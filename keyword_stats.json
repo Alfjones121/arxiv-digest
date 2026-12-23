@@ -257,51 +257,51 @@
   "2D devices": {
     "total_hits": 4,
     "last_hit": "2026-11-04",
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "2D heterostructures": {
     "total_hits": 6,
     "last_hit": "2026-08-28",
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "ARPES": {
-    "total_hits": 126,
-    "last_hit": "2026-12-16",
-    "runs_checked": 113
+    "total_hits": 127,
+    "last_hit": "2026-12-23",
+    "runs_checked": 114
   },
   "nanoARPES": {
     "total_hits": 1,
     "last_hit": "2026-10-26",
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "2D materials": {
     "total_hits": 84,
     "last_hit": "2026-12-21",
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "MicroARPES": {
     "total_hits": 24,
     "last_hit": "2026-11-06",
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "Twisted bilayer graphene": {
-    "total_hits": 82,
-    "last_hit": "2026-12-21",
-    "runs_checked": 113
+    "total_hits": 84,
+    "last_hit": "2026-12-23",
+    "runs_checked": 114
   },
   "graphene": {
-    "total_hits": 725,
-    "last_hit": "2026-12-21",
-    "runs_checked": 113
+    "total_hits": 733,
+    "last_hit": "2026-12-23",
+    "runs_checked": 114
   },
   "Photemission": {
     "total_hits": 0,
     "last_hit": null,
-    "runs_checked": 113
+    "runs_checked": 114
   },
   "Kagome": {
-    "total_hits": 319,
-    "last_hit": "2026-12-18",
-    "runs_checked": 113
+    "total_hits": 326,
+    "last_hit": "2026-12-23",
+    "runs_checked": 114
   }
 }
